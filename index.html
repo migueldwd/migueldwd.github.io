@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Level X - Recomendador Deportivo y Dieta</title>
+  <link rel="stylesheet" href="styles.css" />
+</head><meta name="google-site-verification" content="Axuq3PFRIIdAb72fG4kjK9po0W9DKqB1N6mw_11uHNc" />
+<body>
+  <header>
+    <h1>Level X</h1>
+    <p>Tu guía experta en deporte, entrenamiento y nutrición personalizada</p>
+  </header>
+
+  <section class="intro">
+    <p>
+      En Level X, te ayudamos a potenciar tu rendimiento deportivo con planes personalizados de entrenamiento,
+      recomendaciones de zapatillas y dietas adaptadas a tu deporte y estilo de vida.
+    </p>
+  </section>
+
+  <section class="selector-section">
+    <h2>Selecciona tu deporte</h2>
+    <div class="sport-cards">
+      <div class="sport-card" id="baloncesto-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_Lakers.jpg" alt="LeBron James" />
+        <button data-sport="baloncesto">Baloncesto</button>
+      </div>
+      <div class="sport-card" id="futbol-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Cristiano Ronaldo" />
+        <button data-sport="futbol">Fútbol</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="form-section" class="hidden">
+    <h2 id="form-title"></h2>
+
+    <form id="sport-form">
+      <label>
+        Edad:
+        <input type="number" id="edad" name="edad" min="10" max="80" required />
+      </label>
+
+      <label>
+        Altura (cm):
+        <input type="number" id="altura" name="altura" min="100" max="250" required />
+      </label>
+
+      <label>
+        Peso (kg):
+        <input type="number" id="peso" name="peso" min="30" max="200" required />
+      </label>
+
+      <label>
+        Posición:
+        <select id="posicion" name="posicion" required>
+          <!-- opciones se cargarán según deporte -->
+        </select>
+      </label>
+
+      <label>
+        Marca de zapatillas actual:
+        <input type="text" id="marca-zap" name="marca-zap" placeholder="Ej: Nike, Adidas..." />
+      </label>
+
+      <button type="submit">Obtener Recomendaciones</button>
+    </form>
+  </section>
+
+  <section id="result-section" class="hidden">
+    <h2>Recomendaciones Personalizadas</h2>
+    <div id="result-content"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+google-site-verification: google98614c9629a69c7d.html
